@@ -1,5 +1,5 @@
 <h3 align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Roboto+Mono&size=32&duration=3000&pause=1000&color=2F81F7&center=true&vCenter=true&width=500&lines=Hi%2C+I'm+Ryan!" alt="Hi, I'm Ryan!" />
+  <img src="https://readme-typing-svg.demolab.com?font=Roboto+Mono&size=32&duration=3000&pause=1000&color=2F81F7&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Ryan!;Backend+Developer;Java+%26+Spring+Boot+Developer" alt="Hi, I'm Ryan! Backend Developer" />
 </h3>
 
 <h2>About Me</h2>
@@ -17,7 +17,7 @@
   <li>☕ Java</li>
   <li>⚙️ Back-end development</li>
   <li>🌱 Spring Boot and REST API development</li>
-  <li>🐍 Python for Data Analysis and Artificial Intelligence</li>
+  <li>🏗️ Software Architecture Fundamentals</li>
 </ul>
 
 <h2>Contact</h2>
